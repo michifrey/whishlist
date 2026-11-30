@@ -1,7 +1,7 @@
 {
   "owner": "Michi",
   "year": 2026,
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "reservations": {
     "url": ""
   },
@@ -75,6 +75,21 @@
           "name": "Galaxus",
           "url": "https://www.galaxus.ch/de/s1/product/samsung-hw-q990hen-756-w-1114-kanal-soundbar-69108291"
         }
+      ]
+    },
+    {
+      "id": "awol-aetherion-pro",
+      "title": "Laser-Beamer mit Leinwand",
+      "brand": "AWOL VISION Aetherion Pro · 4K UST + 120\" Bodenleinwand",
+      "category": "technik",
+      "shops": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.de/dp/B0H2F1J242"
+        }
+      ],
+      "related": [
+        "samsung-soundbar"
       ]
     },
     {
